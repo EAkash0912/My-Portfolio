@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+    <nav id="desktop-nav">
+      <div class="logo">E Akash</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#course">Course</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav id="portfolio-nav">
+      <div class="logo">E Akash</div>
+      <div class="portfolio-menu">
+        <div class="portfolio-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+          <li><a href="#course" onclick="toggleMenu()">Course</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="images\AKASH PHOTO (2).jpeg" alt="E Akash profile picture" />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hello, I'm</p>
+        <h1 class="title">E Akash</h1>
+        <p class="section__text__p2">Cybersecurity Analyst</p>
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1">Get To Know</p>
+      <h1 class="title">About Me</h1>
+      <div class="section-container">
+        <div class="section__pic-container">
+          <img
+            src="images\Akash.jpg"
+            alt="Profile picture"
+            class="about-pic"
+          />
+        </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="images\education.png"
+                alt="Education icon"
+                class="icon"
+              />
+              <h3>Bansal Institute of Science and Technology, Bhopal</h3>
+              <p>Master of Computer Applications <br/>2021-2023</p>
+            </div>
+            <div class="details-container">
+              <img
+                src="images\education.png"
+                alt="Education icon"
+                class="icon"
+              />
+              <h3>Government Mahatma Gandhi Memorial Post Graduate College</h3>
+              <p>Bachelor of Computer Applications<br/>2018-2021</p>
+            </div>
+          </div>
+          <div class="text-container">
+            <p>
+              Driven by curiosity and a hands-on approach, I am an MCA graduate from Tamil Nadu with a 
+              keen focus on cybersecurity and automation testing. I thrive on solving real-world problems—
+              whether it’s building an Intrusion Detection System with Snort or developing a secure crypto 
+              dashboard—using tools like Kali Linux, Nmap, WireShark, and Selenium. Adaptable and precise, 
+              I continuously seek out new challenges and stay ahead in tech through ongoing professional 
+              learning and collaboration. My versatile skill set in Java, JavaScript, and React, combined 
+              with recognized certifications, empowers me to deliver robust and efficient security solutions 
+              that make a genuine impact.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <p class="section__text__p1">Explore My</p>
+      <h1 class="title">Skills</h1>
+      <div class="skills-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="skills-sub-title">Skillset</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>JavaScript</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Java</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Nmap</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Wireshark</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>HTML</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>CSS</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Selenium</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Cucumber</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Maltego</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Burpsuite</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Maven</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>DVWA</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>File Inclusion</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Microsoft Office</h3>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="details-container">
+            <h2 class="Skills-sub-title">Tools </h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Kali Linux</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>VsCode</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Eclipse</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Vmware</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Metasploitable</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Ubuntu</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Agile Methodology</h3>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="images\skills.png"
+                  alt="Skills icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Git</h3>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="course">
+      <p class="section__text__p1">Joined</p>
+      <h1 class="title">Course</h1>
+      <div class="details-container">
+        <h3>Cybersecurity Analyst Trainee</h3>
+        <p class="course-subtitle">NASSCOM FutureSkills Prime</p>
+        <ul class="course-list">
+          <li>Risk Assessment & Management</li>
+          <li>Network Security</li>
+          <li>Penetration Testing & Ethical Hacking</li>
+          <li>Web Application Security</li>
+          <li>Endpoint Security</li>
+          <li>Threat Analysis & Incident Response</li>
+        </ul>
+      </div>
+    </section>
+    <section id="projects">
+      <p class="section__text__p1">Browse My Recent</p>
+      <h1 class="title">Projects</h1>
+      <div class="Skills-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="images/Ids.png"
+                alt="Project 1"
+                class="project-img"
+              />
+            </div>
+            <h2 class="Skills-sub-title project-title">Intrusion Detection System Using Snort</h2>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="F:\drive c\Portfolio\My Portfolio\images\Food Website Page.png"
+                alt="Project 2"
+                class="project-img"
+              />
+            </div>
+            <h2 class="Skills-sub-title project-title">Food Website Landing Page</h2>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="F:\drive c\Portfolio\My Portfolio\images\Kryptoknight.png"
+                alt="Project 3"
+                class="project-img"
+              />
+            </div>
+            <h2 class="Skills-sub-title project-title">Kryptoknight</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <p class="section__text__p1">Get in Touch</p>
+      <h1 class="title">Contact Me</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="F:\drive c\Portfolio\My Portfolio\images\phone.png"
+            alt="Phone icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a>7358788079</a></p>
+        </div>
+        <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="F:\drive c\Portfolio\My Portfolio\images\email.png"
+            alt="Email icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="mailto:eakash788mail@gmail.com">eakash788@gmail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="F:\drive c\Portfolio\My Portfolio\images\linkedin.png"
+            alt="LinkedIn icon"
+            class="icon contact-icon"
+          />
+          <p><a href="https://www.linkedin.com/in/akash-e-7273a9248/">LinkedIn</a></p>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#course">Course</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        </div>
+      </nav>
+      <p>Copyright &#169; 2025 E Akash. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
